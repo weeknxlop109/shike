@@ -1,0 +1,88 @@
+{"logTime": "1214/133244", "session": "START"}
+{"logTime": "1214/133244", "level": "INFO", "location": "chrome\\browser\\sessions\\session_service_log.cc:326 EdgeLogSessionServiceMessage", "message": "SessionServiceEvent: kStart - {\r\n   \"crashed\": true,\r\n   \"type\": 0\r\n}\r\n"}
+{"logTime": "1214/133244", "level": "INFO", "location": "chrome\\browser\\ui\\startup\\startup_browser_creator_impl.cc:445 EdgeLogLastSessionExitTypeOnStartup", "message": "Previous Session Exit Type: PreviousSessionExitType::kBrowserCrash"}
+{"logTime": "1214/133244", "level": "INFO", "location": "chrome\\browser\\ui\\startup\\startup_browser_creator_impl.cc:1754 DetermineURLsAndLaunch", "message": "Startup Preference: 0"}
+{"logTime": "1214/133244", "level": "INFO", "location": "chrome\\browser\\ui\\startup\\startup_browser_creator_impl.cc:1756 DetermineURLsAndLaunch", "message": "Browser Open Behavior: 0"}
+{"logTime": "1214/133244", "level": "INFO", "location": "components\\sessions\\core\\command_storage_backend.cc:636 ReadLastSessionCommands", "message": "Last session file (currently used): Session_13441687225402006"}
+{"logTime": "1214/133244", "level": "INFO", "location": "components\\sessions\\core\\session_service_commands.cc:841 CreateTabsAndWindows", "message": "Commands to decode: 47"}
+{"logTime": "1214/133244", "level": "INFO", "location": "components\\sessions\\core\\session_service_commands.cc:2247 RestoreSessionFromCommands", "message": "Parse from commands results: Tabs 4, groups 0, windows 1, discarded windows 0"}
+{"logTime": "1214/133244", "level": "INFO", "location": "components\\sessions\\core\\session_service_commands.cc:598 EdgeLogDecodeResults", "message": "All tabs/windows/tab groups decoded"}
+{"logTime": "1214/133244", "level": "INFO", "location": "components\\sessions\\core\\session_service_commands.cc:600 EdgeLogDecodeResults", "message": "Decoded windows: 1, discarded windows: 0"}
+{"logTime": "1214/133244", "level": "INFO", "location": "chrome\\browser\\ui\\views\\session_crashed_bubble_view.cc:372 ShowBubbleImpl", "message": "Session crashed bubble shown. PWILO checkbox present: false"}
+{"logTime": "1214/133654", "session": "START"}
+{"logTime": "1214/133654", "level": "INFO", "location": "chrome\\browser\\sessions\\session_service_log.cc:326 EdgeLogSessionServiceMessage", "message": "SessionServiceEvent: kStart - {\r\n   \"crashed\": true,\r\n   \"type\": 0\r\n}\r\n"}
+{"logTime": "1214/133654", "level": "INFO", "location": "chrome\\browser\\ui\\startup\\startup_browser_creator_impl.cc:445 EdgeLogLastSessionExitTypeOnStartup", "message": "Previous Session Exit Type: PreviousSessionExitType::kBrowserCrash"}
+{"logTime": "1214/133654", "level": "INFO", "location": "chrome\\browser\\ui\\startup\\startup_browser_creator_impl.cc:1754 DetermineURLsAndLaunch", "message": "Startup Preference: 0"}
+{"logTime": "1214/133654", "level": "INFO", "location": "chrome\\browser\\ui\\startup\\startup_browser_creator_impl.cc:1756 DetermineURLsAndLaunch", "message": "Browser Open Behavior: 0"}
+{"logTime": "1214/133655", "level": "INFO", "location": "components\\sessions\\core\\command_storage_backend.cc:636 ReadLastSessionCommands", "message": "Last session file (currently used): Session_13441687225402006"}
+{"logTime": "1214/133655", "level": "INFO", "location": "components\\sessions\\core\\session_service_commands.cc:841 CreateTabsAndWindows", "message": "Commands to decode: 47"}
+{"logTime": "1214/133655", "level": "INFO", "location": "components\\sessions\\core\\session_service_commands.cc:2247 RestoreSessionFromCommands", "message": "Parse from commands results: Tabs 4, groups 0, windows 1, discarded windows 0"}
+{"logTime": "1214/133655", "level": "INFO", "location": "components\\sessions\\core\\session_service_commands.cc:598 EdgeLogDecodeResults", "message": "All tabs/windows/tab groups decoded"}
+{"logTime": "1214/133655", "level": "INFO", "location": "components\\sessions\\core\\session_service_commands.cc:600 EdgeLogDecodeResults", "message": "Decoded windows: 1, discarded windows: 0"}
+{"logTime": "1214/133655", "level": "INFO", "location": "chrome\\browser\\ui\\views\\session_crashed_bubble_view.cc:372 ShowBubbleImpl", "message": "Session crashed bubble shown. PWILO checkbox present: false"}
+{"logTime": "1214/141932", "session": "START"}
+{"logTime": "1214/141932", "level": "INFO", "location": "chrome\\browser\\sessions\\session_service_log.cc:326 EdgeLogSessionServiceMessage", "message": "SessionServiceEvent: kStart - {\r\n   \"crashed\": true,\r\n   \"type\": 0\r\n}\r\n"}
+{"logTime": "1214/141932", "level": "INFO", "location": "chrome\\browser\\ui\\startup\\startup_browser_creator_impl.cc:445 EdgeLogLastSessionExitTypeOnStartup", "message": "Previous Session Exit Type: PreviousSessionExitType::kBrowserCrash"}
+{"logTime": "1214/141932", "level": "INFO", "location": "chrome\\browser\\ui\\startup\\startup_browser_creator_impl.cc:1754 DetermineURLsAndLaunch", "message": "Startup Preference: 0"}
+{"logTime": "1214/141932", "level": "INFO", "location": "chrome\\browser\\ui\\startup\\startup_browser_creator_impl.cc:1756 DetermineURLsAndLaunch", "message": "Browser Open Behavior: 0"}
+{"logTime": "1214/141932", "level": "INFO", "location": "components\\sessions\\core\\command_storage_backend.cc:636 ReadLastSessionCommands", "message": "Last session file (currently used): Session_13441687225402006"}
+{"logTime": "1214/141932", "level": "INFO", "location": "components\\sessions\\core\\session_service_commands.cc:841 CreateTabsAndWindows", "message": "Commands to decode: 47"}
+{"logTime": "1214/141932", "level": "INFO", "location": "components\\sessions\\core\\session_service_commands.cc:2247 RestoreSessionFromCommands", "message": "Parse from commands results: Tabs 4, groups 0, windows 1, discarded windows 0"}
+{"logTime": "1214/141932", "level": "INFO", "location": "components\\sessions\\core\\session_service_commands.cc:598 EdgeLogDecodeResults", "message": "All tabs/windows/tab groups decoded"}
+{"logTime": "1214/141932", "level": "INFO", "location": "components\\sessions\\core\\session_service_commands.cc:600 EdgeLogDecodeResults", "message": "Decoded windows: 1, discarded windows: 0"}
+{"logTime": "1214/141932", "level": "INFO", "location": "chrome\\browser\\ui\\views\\session_crashed_bubble_view.cc:372 ShowBubbleImpl", "message": "Session crashed bubble shown. PWILO checkbox present: false"}
+{"logTime": "1214/143437", "session": "START"}
+{"logTime": "1214/143437", "level": "INFO", "location": "chrome\\browser\\sessions\\session_service_log.cc:326 EdgeLogSessionServiceMessage", "message": "SessionServiceEvent: kStart - {\r\n   \"crashed\": true,\r\n   \"type\": 0\r\n}\r\n"}
+{"logTime": "1214/143437", "level": "INFO", "location": "chrome\\browser\\ui\\startup\\startup_browser_creator_impl.cc:445 EdgeLogLastSessionExitTypeOnStartup", "message": "Previous Session Exit Type: PreviousSessionExitType::kBrowserCrash"}
+{"logTime": "1214/143437", "level": "INFO", "location": "chrome\\browser\\ui\\startup\\startup_browser_creator_impl.cc:1754 DetermineURLsAndLaunch", "message": "Startup Preference: 0"}
+{"logTime": "1214/143437", "level": "INFO", "location": "chrome\\browser\\ui\\startup\\startup_browser_creator_impl.cc:1756 DetermineURLsAndLaunch", "message": "Browser Open Behavior: 0"}
+{"logTime": "1214/143438", "level": "INFO", "location": "components\\sessions\\core\\command_storage_backend.cc:636 ReadLastSessionCommands", "message": "Last session file (currently used): Session_13441687225402006"}
+{"logTime": "1214/143438", "level": "INFO", "location": "components\\sessions\\core\\session_service_commands.cc:841 CreateTabsAndWindows", "message": "Commands to decode: 47"}
+{"logTime": "1214/143438", "level": "INFO", "location": "components\\sessions\\core\\session_service_commands.cc:2247 RestoreSessionFromCommands", "message": "Parse from commands results: Tabs 4, groups 0, windows 1, discarded windows 0"}
+{"logTime": "1214/143438", "level": "INFO", "location": "components\\sessions\\core\\session_service_commands.cc:598 EdgeLogDecodeResults", "message": "All tabs/windows/tab groups decoded"}
+{"logTime": "1214/143438", "level": "INFO", "location": "components\\sessions\\core\\session_service_commands.cc:600 EdgeLogDecodeResults", "message": "Decoded windows: 1, discarded windows: 0"}
+{"logTime": "1214/143438", "level": "INFO", "location": "chrome\\browser\\ui\\views\\session_crashed_bubble_view.cc:372 ShowBubbleImpl", "message": "Session crashed bubble shown. PWILO checkbox present: false"}
+{"logTime": "1214/151253", "session": "START"}
+{"logTime": "1214/151253", "level": "INFO", "location": "chrome\\browser\\sessions\\session_service_log.cc:326 EdgeLogSessionServiceMessage", "message": "SessionServiceEvent: kStart - {\r\n   \"crashed\": true,\r\n   \"type\": 0\r\n}\r\n"}
+{"logTime": "1214/151253", "level": "INFO", "location": "chrome\\browser\\ui\\startup\\startup_browser_creator_impl.cc:445 EdgeLogLastSessionExitTypeOnStartup", "message": "Previous Session Exit Type: PreviousSessionExitType::kBrowserCrash"}
+{"logTime": "1214/151253", "level": "INFO", "location": "chrome\\browser\\ui\\startup\\startup_browser_creator_impl.cc:1754 DetermineURLsAndLaunch", "message": "Startup Preference: 0"}
+{"logTime": "1214/151253", "level": "INFO", "location": "chrome\\browser\\ui\\startup\\startup_browser_creator_impl.cc:1756 DetermineURLsAndLaunch", "message": "Browser Open Behavior: 0"}
+{"logTime": "1214/151253", "level": "INFO", "location": "components\\sessions\\core\\command_storage_backend.cc:636 ReadLastSessionCommands", "message": "Last session file (currently used): Session_13441687225402006"}
+{"logTime": "1214/151253", "level": "INFO", "location": "components\\sessions\\core\\session_service_commands.cc:841 CreateTabsAndWindows", "message": "Commands to decode: 47"}
+{"logTime": "1214/151253", "level": "INFO", "location": "components\\sessions\\core\\session_service_commands.cc:2247 RestoreSessionFromCommands", "message": "Parse from commands results: Tabs 4, groups 0, windows 1, discarded windows 0"}
+{"logTime": "1214/151253", "level": "INFO", "location": "components\\sessions\\core\\session_service_commands.cc:598 EdgeLogDecodeResults", "message": "All tabs/windows/tab groups decoded"}
+{"logTime": "1214/151253", "level": "INFO", "location": "components\\sessions\\core\\session_service_commands.cc:600 EdgeLogDecodeResults", "message": "Decoded windows: 1, discarded windows: 0"}
+{"logTime": "1214/151253", "level": "INFO", "location": "chrome\\browser\\ui\\views\\session_crashed_bubble_view.cc:372 ShowBubbleImpl", "message": "Session crashed bubble shown. PWILO checkbox present: false"}
+{"logTime": "1214/151434", "session": "START"}
+{"logTime": "1214/151434", "level": "INFO", "location": "chrome\\browser\\sessions\\session_service_log.cc:326 EdgeLogSessionServiceMessage", "message": "SessionServiceEvent: kStart - {\r\n   \"crashed\": true,\r\n   \"type\": 0\r\n}\r\n"}
+{"logTime": "1214/151434", "level": "INFO", "location": "chrome\\browser\\ui\\startup\\startup_browser_creator_impl.cc:445 EdgeLogLastSessionExitTypeOnStartup", "message": "Previous Session Exit Type: PreviousSessionExitType::kBrowserCrash"}
+{"logTime": "1214/151434", "level": "INFO", "location": "chrome\\browser\\ui\\startup\\startup_browser_creator_impl.cc:1754 DetermineURLsAndLaunch", "message": "Startup Preference: 0"}
+{"logTime": "1214/151434", "level": "INFO", "location": "chrome\\browser\\ui\\startup\\startup_browser_creator_impl.cc:1756 DetermineURLsAndLaunch", "message": "Browser Open Behavior: 0"}
+{"logTime": "1214/151435", "level": "INFO", "location": "components\\sessions\\core\\command_storage_backend.cc:636 ReadLastSessionCommands", "message": "Last session file (currently used): Session_13441687225402006"}
+{"logTime": "1214/151435", "level": "INFO", "location": "components\\sessions\\core\\session_service_commands.cc:841 CreateTabsAndWindows", "message": "Commands to decode: 47"}
+{"logTime": "1214/151435", "level": "INFO", "location": "components\\sessions\\core\\session_service_commands.cc:2247 RestoreSessionFromCommands", "message": "Parse from commands results: Tabs 4, groups 0, windows 1, discarded windows 0"}
+{"logTime": "1214/151435", "level": "INFO", "location": "components\\sessions\\core\\session_service_commands.cc:598 EdgeLogDecodeResults", "message": "All tabs/windows/tab groups decoded"}
+{"logTime": "1214/151435", "level": "INFO", "location": "components\\sessions\\core\\session_service_commands.cc:600 EdgeLogDecodeResults", "message": "Decoded windows: 1, discarded windows: 0"}
+{"logTime": "1214/151435", "level": "INFO", "location": "chrome\\browser\\ui\\views\\session_crashed_bubble_view.cc:372 ShowBubbleImpl", "message": "Session crashed bubble shown. PWILO checkbox present: false"}
+{"logTime": "1214/151753", "session": "START"}
+{"logTime": "1214/151753", "level": "INFO", "location": "chrome\\browser\\sessions\\session_service_log.cc:326 EdgeLogSessionServiceMessage", "message": "SessionServiceEvent: kStart - {\r\n   \"crashed\": true,\r\n   \"type\": 0\r\n}\r\n"}
+{"logTime": "1214/151753", "level": "INFO", "location": "chrome\\browser\\ui\\startup\\startup_browser_creator_impl.cc:445 EdgeLogLastSessionExitTypeOnStartup", "message": "Previous Session Exit Type: PreviousSessionExitType::kBrowserCrash"}
+{"logTime": "1214/151753", "level": "INFO", "location": "chrome\\browser\\ui\\startup\\startup_browser_creator_impl.cc:1754 DetermineURLsAndLaunch", "message": "Startup Preference: 0"}
+{"logTime": "1214/151753", "level": "INFO", "location": "chrome\\browser\\ui\\startup\\startup_browser_creator_impl.cc:1756 DetermineURLsAndLaunch", "message": "Browser Open Behavior: 0"}
+{"logTime": "1214/151753", "level": "INFO", "location": "components\\sessions\\core\\command_storage_backend.cc:636 ReadLastSessionCommands", "message": "Last session file (currently used): Session_13441687225402006"}
+{"logTime": "1214/151753", "level": "INFO", "location": "components\\sessions\\core\\session_service_commands.cc:841 CreateTabsAndWindows", "message": "Commands to decode: 47"}
+{"logTime": "1214/151753", "level": "INFO", "location": "components\\sessions\\core\\session_service_commands.cc:2247 RestoreSessionFromCommands", "message": "Parse from commands results: Tabs 4, groups 0, windows 1, discarded windows 0"}
+{"logTime": "1214/151753", "level": "INFO", "location": "components\\sessions\\core\\session_service_commands.cc:598 EdgeLogDecodeResults", "message": "All tabs/windows/tab groups decoded"}
+{"logTime": "1214/151753", "level": "INFO", "location": "components\\sessions\\core\\session_service_commands.cc:600 EdgeLogDecodeResults", "message": "Decoded windows: 1, discarded windows: 0"}
+{"logTime": "1214/151753", "level": "INFO", "location": "chrome\\browser\\ui\\views\\session_crashed_bubble_view.cc:372 ShowBubbleImpl", "message": "Session crashed bubble shown. PWILO checkbox present: false"}
+{"logTime": "1215/031035", "session": "START"}
+{"logTime": "1215/031035", "level": "INFO", "location": "chrome\\browser\\sessions\\session_service_log.cc:326 EdgeLogSessionServiceMessage", "message": "SessionServiceEvent: kStart - {\r\n   \"crashed\": true,\r\n   \"type\": 0\r\n}\r\n"}
+{"logTime": "1215/031035", "level": "INFO", "location": "chrome\\browser\\ui\\startup\\startup_browser_creator_impl.cc:445 EdgeLogLastSessionExitTypeOnStartup", "message": "Previous Session Exit Type: PreviousSessionExitType::kBrowserCrash"}
+{"logTime": "1215/031035", "level": "INFO", "location": "chrome\\browser\\ui\\startup\\startup_browser_creator_impl.cc:1754 DetermineURLsAndLaunch", "message": "Startup Preference: 0"}
+{"logTime": "1215/031035", "level": "INFO", "location": "chrome\\browser\\ui\\startup\\startup_browser_creator_impl.cc:1756 DetermineURLsAndLaunch", "message": "Browser Open Behavior: 0"}
+{"logTime": "1215/031036", "level": "INFO", "location": "components\\sessions\\core\\command_storage_backend.cc:636 ReadLastSessionCommands", "message": "Last session file (currently used): Session_13441687225402006"}
+{"logTime": "1215/031036", "level": "INFO", "location": "components\\sessions\\core\\session_service_commands.cc:841 CreateTabsAndWindows", "message": "Commands to decode: 47"}
+{"logTime": "1215/031036", "level": "INFO", "location": "components\\sessions\\core\\session_service_commands.cc:2247 RestoreSessionFromCommands", "message": "Parse from commands results: Tabs 4, groups 0, windows 1, discarded windows 0"}
+{"logTime": "1215/031036", "level": "INFO", "location": "components\\sessions\\core\\session_service_commands.cc:598 EdgeLogDecodeResults", "message": "All tabs/windows/tab groups decoded"}
+{"logTime": "1215/031036", "level": "INFO", "location": "components\\sessions\\core\\session_service_commands.cc:600 EdgeLogDecodeResults", "message": "Decoded windows: 1, discarded windows: 0"}
+{"logTime": "1215/031036", "level": "INFO", "location": "chrome\\browser\\ui\\views\\session_crashed_bubble_view.cc:372 ShowBubbleImpl", "message": "Session crashed bubble shown. PWILO checkbox present: false"}

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 纸白：Compose 首帧之前显示的就是它，颜色必须和 Compose 主题里的 paper 一致，
+         否则冷启动时能看见一下明显的闪白。 -->
+    <color name="paper">#F7F5EF</color>
+    <color name="ink">#1C2321</color>
+    <color name="ic_launcher_background">#2F6B57</color>
+</resources>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="270" viewBox="0 0 480 270">
+<rect width="480" height="270" fill="#FFFDF8"/>
+<rect width="480" height="6" fill="#B4452F"/>
+<text x="28" y="46" font-family="serif" font-size="13" fill="#7C838C">§ 3.2 罗尔定理与柯西定理</text>
+<text x="28" y="92" font-family="serif" font-size="20" fill="#1A1D21">罗尔：f(a)=f(b) ⇒ 存在 ξ，f′(ξ)=0</text>
+<text x="28" y="128" font-family="serif" font-size="20" fill="#1A1D21">柯西：两函数之比的中值形式</text>
+<text x="28" y="164" font-family="serif" font-size="20" fill="#1A1D21">三个条件缺一不可</text>
+<line x1="28" y1="210" x2="452" y2="210" stroke="#E3DCCE"/>
+<text x="28" y="238" font-family="sans-serif" font-size="11" fill="#B3AA9A">p.14 · 拾课演示页</text>
+</svg>

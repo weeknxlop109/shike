@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+      用系统 Material 主题而不是 AppCompat/Material Components：
+      整个界面是 Compose 画的，XML 主题只负责「Compose 接手之前」的窗口底色与状态栏，
+      多引一个 AppCompat 只会让 APK 变大、让主题继承链变复杂。
+    -->
+    <style name="Theme.Shike" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/paper</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+    </style>
+</resources>

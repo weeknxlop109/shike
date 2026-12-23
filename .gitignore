@@ -1,0 +1,20 @@
+# 本机工具链（JDK / Gradle / Android SDK，约 1.4 GB，可随时重建）
+.toolchain/
+# 构建日志与临时产物
+*.log
+tmp/
+# 问答服务的凭据（不进代码库；浏览器全程拿不到它）
+.secrets/
+# Gradle 缓存和构建产物（超过 GitHub 100MB 限制）
+.gradle-local/
+*.zip
+*.jar
+
+# local OCR/ASR models (re-download with tools/get_models.ps1, not stored in repo)
+web/vendor/ocr/*.wasm
+web/vendor/ocr/*.wasm.js
+web/vendor/ocr/*.traineddata.gz
+web/vendor/asr/model.tar.gz
+web/vendor/asr/vosk.js
+.cache/
+web/shots/.profile-*/

@@ -1,0 +1,4 @@
+2026/12/14-20:34:23.907 b3c Reusing MANIFEST E:\dswork\AI+学习力\web\shots\.profile\Default\Local Storage\leveldb/MANIFEST-000001
+2026/12/14-20:34:23.908 b3c Recovering log #3
+2026/12/14-20:34:23.909 b3c (ignoring error) E:\dswork\AI+学习力\web\shots\.profile\Default\Local Storage\leveldb/000003.log: dropping 6565 bytes; Corruption: checksum mismatch
+2026/12/14-20:34:23.914 b3c Reusing old log E:\dswork\AI+学习力\web\shots\.profile\Default\Local Storage\leveldb/000003.log 

@@ -1,0 +1,5 @@
+2026/12/14-23:18:16.307 3980 Reusing MANIFEST E:\dswork\AI+学习力\web\shots\.profile-rec\Default\Local Storage\leveldb/MANIFEST-000001
+2026/12/14-23:18:16.309 3980 Recovering log #7
+2026/12/14-23:18:16.310 3980 (ignoring error) E:\dswork\AI+学习力\web\shots\.profile-rec\Default\Local Storage\leveldb/000007.log: dropping 32768 bytes; Corruption: checksum mismatch
+2026/12/14-23:18:16.310 3980 (ignoring error) E:\dswork\AI+学习力\web\shots\.profile-rec\Default\Local Storage\leveldb/000007.log: dropping 28055 bytes; Corruption: error in middle of record
+2026/12/14-23:18:16.317 3980 Reusing old log E:\dswork\AI+学习力\web\shots\.profile-rec\Default\Local Storage\leveldb/000007.log 

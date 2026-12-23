@@ -1,0 +1,182 @@
+{
+   "checksum": "f951ff692e57b691e9f459abfe97cb73",
+   "roots": {
+      "bookmark_bar": {
+         "children": [ {
+            "date_added": "13441728597104689",
+            "date_last_used": "0",
+            "guid": "0bbfacf6-47f4-43d5-b744-e29c5d4f818e",
+            "id": "22",
+            "name": "Lenovo Support",
+            "show_icon": false,
+            "source": "oem_preload",
+            "type": "url",
+            "url": "https://support.lenovo.com/",
+            "visit_count": 0
+         }, {
+            "date_added": "13441728597104169",
+            "date_last_used": "0",
+            "guid": "9f787a40-133d-4616-bf81-b39831aac75f",
+            "id": "21",
+            "name": "Lenovo",
+            "show_icon": false,
+            "source": "oem_preload",
+            "type": "url",
+            "url": "https://www.lenovo.com/",
+            "visit_count": 0
+         }, {
+            "date_added": "13441728525503692",
+            "date_last_used": "0",
+            "guid": "131d53dd-faed-48d4-a47a-dc22b22f598d",
+            "id": "19",
+            "name": "Lenovo Support",
+            "show_icon": false,
+            "source": "oem_preload",
+            "type": "url",
+            "url": "https://support.lenovo.com/",
+            "visit_count": 0
+         }, {
+            "date_added": "13441728525503131",
+            "date_last_used": "0",
+            "guid": "e4cecb9a-6c55-44b0-8ac3-f2e690926f96",
+            "id": "18",
+            "name": "Lenovo",
+            "show_icon": false,
+            "source": "oem_preload",
+            "type": "url",
+            "url": "https://www.lenovo.com/",
+            "visit_count": 0
+         }, {
+            "date_added": "13441728506082583",
+            "date_last_used": "0",
+            "guid": "76a32772-6268-41db-9396-7ef408368011",
+            "id": "16",
+            "name": "Lenovo Support",
+            "show_icon": false,
+            "source": "oem_preload",
+            "type": "url",
+            "url": "https://support.lenovo.com/",
+            "visit_count": 0
+         }, {
+            "date_added": "13441728506081969",
+            "date_last_used": "0",
+            "guid": "3303c129-43ab-4ca9-91e3-813af3d1ad5f",
+            "id": "15",
+            "name": "Lenovo",
+            "show_icon": false,
+            "source": "oem_preload",
+            "type": "url",
+            "url": "https://www.lenovo.com/",
+            "visit_count": 0
+         }, {
+            "date_added": "13441728378261448",
+            "date_last_used": "0",
+            "guid": "50408418-da84-45bc-9818-9db3e75bcd43",
+            "id": "13",
+            "name": "Lenovo Support",
+            "show_icon": false,
+            "source": "oem_preload",
+            "type": "url",
+            "url": "https://support.lenovo.com/",
+            "visit_count": 0
+         }, {
+            "date_added": "13441728378260993",
+            "date_last_used": "0",
+            "guid": "ec8d9791-e37e-4041-b531-4fcc368ee851",
+            "id": "12",
+            "name": "Lenovo",
+            "show_icon": false,
+            "source": "oem_preload",
+            "type": "url",
+            "url": "https://www.lenovo.com/",
+            "visit_count": 0
+         }, {
+            "date_added": "13441728269018114",
+            "date_last_used": "0",
+            "guid": "c9e5d568-1ac7-4736-8297-6f41c72a0d55",
+            "id": "10",
+            "name": "Lenovo Support",
+            "show_icon": false,
+            "source": "oem_preload",
+            "type": "url",
+            "url": "https://support.lenovo.com/",
+            "visit_count": 0
+         }, {
+            "date_added": "13441728269017686",
+            "date_last_used": "0",
+            "guid": "f95d9ffb-1da6-4b4e-b78d-0eb18d40fb56",
+            "id": "9",
+            "name": "Lenovo",
+            "show_icon": false,
+            "source": "oem_preload",
+            "type": "url",
+            "url": "https://www.lenovo.com/",
+            "visit_count": 0
+         }, {
+            "date_added": "13441727942675733",
+            "date_last_used": "0",
+            "guid": "fda2e67d-bfcf-4615-90d9-beab29c081ba",
+            "id": "7",
+            "name": "Lenovo Support",
+            "show_icon": false,
+            "source": "oem_preload",
+            "type": "url",
+            "url": "https://support.lenovo.com/",
+            "visit_count": 0
+         }, {
+            "date_added": "13441727942675397",
+            "date_last_used": "0",
+            "guid": "8aeae9a7-669c-4aaa-8159-b04e3c44d4cd",
+            "id": "6",
+            "name": "Lenovo",
+            "show_icon": false,
+            "source": "oem_preload",
+            "type": "url",
+            "url": "https://www.lenovo.com/",
+            "visit_count": 0
+         } ],
+         "date_added": "13441727942450178",
+         "date_last_used": "0",
+         "date_modified": "13441728597104689",
+         "guid": "0bc5d13f-2cba-5d74-951f-3f233fe6c908",
+         "id": "1",
+         "name": "收藏夹栏",
+         "source": "unknown",
+         "type": "folder"
+      },
+      "other": {
+         "children": [  ],
+         "date_added": "13441727942450178",
+         "date_last_used": "0",
+         "date_modified": "0",
+         "guid": "82b081ec-3dd3-529c-8475-ab6c344590dd",
+         "id": "2",
+         "name": "其他收藏夹",
+         "source": "unknown",
+         "type": "folder"
+      },
+      "synced": {
+         "children": [  ],
+         "date_added": "13441727942450178",
+         "date_last_used": "0",
+         "date_modified": "0",
+         "guid": "4cf2e351-0e85-532b-bb37-df045d8f8d0f",
+         "id": "3",
+         "name": "移动收藏夹",
+         "source": "unknown",
+         "type": "folder"
+      },
+      "workspaces_v2": {
+         "children": [  ],
+         "date_added": "13441727942450178",
+         "date_last_used": "0",
+         "date_modified": "0",
+         "guid": "75aa6670-344f-549d-b742-660f029506ab",
+         "id": "4",
+         "name": "工作区",
+         "source": "unknown",
+         "type": "folder"
+      }
+   },
+   "version": 1
+}

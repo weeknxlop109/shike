@@ -1,0 +1,213 @@
+/* 课程表模块：样式完全隔离在 .tt-shell 下。 */
+.tt-shell { display: flex; flex-direction: column; gap: 12px; padding: 4px 0 28px; }
+/* 导入课程表：整屏最显眼的位置、最大的一个按钮 */
+.tt-import-hero { display: flex; align-items: center; gap: 14px; width: 100%; min-height: 92px; padding: 16px 16px; border: 1.5px solid var(--blue); border-radius: 18px; background: var(--blue-bg); color: var(--blue-ink); text-align: left; font: inherit; cursor: pointer; box-shadow: 0 8px 22px rgba(23,25,28,.09); }
+.tt-import-hero:hover { filter: brightness(.98); }
+.tt-import-hero:active { transform: translateY(1px); }
+.tt-import-hero:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }
+.tt-import-ico { flex: 0 0 54px; width: 54px; height: 54px; display: grid; place-items: center; border-radius: 16px; background: var(--blue); color: #fff; }
+.tt-import-ico svg { width: 28px; height: 28px; }
+.tt-import-txt { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 4px; }
+.tt-import-txt b { font-size: 19px; font-weight: 700; letter-spacing: -.01em; }
+.tt-import-txt span { font-size: 12.5px; color: var(--ink-2); }
+.tt-chev { flex: 0 0 auto; font-size: 22px; line-height: 1; color: var(--ink-3); }
+.tt-intro { padding: 4px 2px 2px; }
+.tt-kicker { margin: 0; color: var(--blue); font-size: 12px; font-weight: 600; letter-spacing: .05em; }
+.tt-intro h2 { margin: 5px 0 4px; font-size: 23px; line-height: 1.3; font-weight: 650; letter-spacing: -.02em; }
+.tt-intro p:last-child { margin: 0; max-width: 34em; color: var(--ink-2); font-size: 13px; line-height: 1.55; }
+.tt-card, .tt-preview { padding: 14px; border: 1px solid var(--line); border-radius: 16px; background: var(--card); box-shadow: 0 1px 2px rgba(23,25,28,.04); }
+.tt-form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.tt-form-grid label { display: flex; flex-direction: column; gap: 5px; min-width: 0; font-size: 12px; color: var(--ink-2); }
+.tt-form-grid input, .tt-form-grid select { width: 100%; min-width: 0; height: 42px; padding: 0 10px; border: 1px solid var(--line); border-radius: 10px; background: var(--paper); color: var(--ink); font: inherit; font-size: 14px; }
+.tt-form-grid input:focus, .tt-form-grid select:focus { outline: 2px solid var(--blue); outline-offset: 1px; }
+.tt-form-grid .tt-wide { grid-column: 1 / -1; }
+.tt-primary, .tt-secondary, .tt-delete { min-height: 40px; border-radius: 10px; padding: 0 13px; font: inherit; font-size: 13px; font-weight: 600; cursor: pointer; }
+.tt-primary { margin-top: 12px; background: var(--blue); color: #fff; border: 1px solid var(--blue); }
+.tt-primary:disabled, .tt-secondary:disabled { opacity: .45; cursor: not-allowed; }
+.tt-secondary { background: var(--paper); color: var(--ink); border: 1px solid var(--line); }
+.tt-actions { display: flex; flex-wrap: wrap; gap: 7px; }
+.tt-section-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 8px; }
+.tt-section-head > b { font-size: 14px; }
+.tt-section-head .tt-actions .tt-secondary { min-height: 34px; padding: 0 9px; font-size: 12px; }
+.tt-row { display: flex; align-items: center; gap: 8px; border-top: 1px solid var(--line); }
+.tt-open { flex: 1; min-width: 0; display: flex; align-items: center; gap: 10px; padding: 11px 4px; background: transparent; border: 0; color: inherit; text-align: left; font: inherit; cursor: pointer; border-radius: 10px; }
+.tt-open:hover { background: var(--paper); }
+.tt-open:focus-visible { outline: 2px solid var(--blue); outline-offset: 1px; }
+.tt-go { color: var(--blue); font-size: 12px; font-weight: 600; }
+.tt-day { flex: 0 0 40px; width: 40px; height: 40px; display: grid; place-items: center; border-radius: 12px; background: var(--blue-bg); color: var(--blue-ink); font-size: 13px; font-weight: 650; }
+.tt-main { min-width: 0; flex: 1; display: flex; flex-direction: column; gap: 3px; }
+.tt-main b { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 14px; }
+.tt-main span { color: var(--ink-2); font-size: 12px; line-height: 1.4; }
+.tt-main .tt-go { color: var(--blue); font-weight: 600; }
+.tt-delete { min-height: 34px; padding: 0 9px; color: var(--rose); background: transparent; border: 1px solid var(--line); font-size: 12px; }
+.tt-empty { padding: 14px 4px 4px; margin: 0; color: var(--ink-3); font-size: 13px; line-height: 1.6; }
+.tt-hint, .tt-foot, .tt-message { margin: 8px 0 0; color: var(--ink-3); font-size: 11.5px; line-height: 1.5; }
+.tt-preview-head { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px; font-size: 13px; }
+.tt-preview-head span { color: var(--ink-2); font-size: 12px; }
+.tt-preview-list { display: flex; flex-direction: column; gap: 5px; margin-top: 10px; color: var(--ink-2); font-size: 12px; }
+.tt-errors { margin-top: 8px; padding: 8px 10px; border-radius: 10px; background: var(--amber-bg); color: var(--ink-2); }
+.tt-errors p { margin: 3px 0; font-size: 11.5px; line-height: 1.45; }
+.tt-preview .tt-actions { margin-top: 10px; }
+.tt-preview .tt-primary { margin-top: 0; }
+.tt-message { padding: 9px 10px; border-radius: 10px; background: var(--blue-bg); color: var(--blue-ink); }
+@media (max-width: 350px) { .tt-card, .tt-preview { padding: 11px; } .tt-section-head { align-items: flex-start; flex-direction: column; } }
+.phone[data-theme="night"] .tt-card, .phone[data-theme="night"] .tt-preview { background: var(--card); border-color: var(--line); }
+.phone[data-theme="night"] .tt-day { background: var(--blue-bg); color: var(--blue); }
+
+/* ── 导入方式面板 ─────────────────────────────────────── */
+.tt-mini { min-height: 32px; padding: 0 10px; font-size: 12px; border-radius: 9px; }
+.tt-import-panel .tt-section-head { margin-bottom: 10px; }
+.tt-field-label { display: block; margin-bottom: 5px; color: var(--ink-2); font-size: 12px; }
+.tt-choice { display: flex; align-items: center; gap: 10px; width: 100%; min-height: 48px; padding: 10px 12px; border: 1px solid var(--line); border-radius: 12px; background: var(--paper); color: var(--ink); text-align: left; font: inherit; cursor: pointer; }
+.tt-choice:hover { border-color: var(--blue); }
+.tt-choice:focus-visible { outline: 2px solid var(--blue); outline-offset: 1px; }
+.tt-choice b { font-size: 14px; white-space: nowrap; }
+.tt-choice span { margin-left: auto; color: var(--ink-3); font-size: 11.5px; line-height: 1.4; text-align: right; }
+.tt-choice[disabled] { opacity: .55; cursor: default; }
+.tt-choice-row { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 8px; }
+.tt-choice-row .tt-choice { min-width: 0; }
+.tt-choice-row .tt-choice span { margin-left: 0; text-align: left; }
+.tt-import-panel > .tt-hint { margin-top: 8px; }
+.tt-sub-last { margin-top: 14px; padding-top: 12px; border-top: 1px dashed var(--line); }
+.tt-sub { margin-top: 12px; }
+.tt-sub textarea, .tt-sub input[type=url] { display: block; width: 100%; min-width: 0; padding: 9px 10px; border: 1px solid var(--line); border-radius: 10px; background: var(--paper); color: var(--ink); font: inherit; font-size: 13px; line-height: 1.5; }
+.tt-sub textarea { min-height: 70px; resize: vertical; }
+.tt-sub textarea:focus, .tt-sub input[type=url]:focus { outline: 2px solid var(--blue); outline-offset: 1px; }
+.tt-sub .tt-secondary { margin-top: 7px; min-height: 36px; }
+.tt-sub .tt-hint { margin-top: 7px; }
+.tt-tag { display: inline-block; padding: 1px 6px; border-radius: 6px; background: var(--blue-bg); color: var(--blue-ink); font-size: 10.5px; line-height: 1.5; white-space: nowrap; }
+.tt-main .tt-tag { color: var(--blue-ink); font-size: 10.5px; }
+.tt-main .tt-tag-soft { background: var(--paper); color: var(--ink-3); font-weight: 500; }
+.tt-tags { display: flex; flex-wrap: wrap; gap: 4px; }
+.tt-row-tools { display: flex; align-items: center; gap: 6px; flex: 0 0 auto; }
+.tt-edit { min-height: 34px; padding: 0 9px; border: 1px solid var(--line); border-radius: 10px; background: transparent; color: var(--blue-ink); font: inherit; font-size: 12px; font-weight: 600; cursor: pointer; }
+.tt-edit:hover { background: var(--blue-bg); }
+.tt-undo-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; padding: 9px 10px; border-radius: 10px; background: var(--blue-bg); color: var(--blue-ink); font-size: 12px; line-height: 1.5; }
+.tt-undo { min-height: 32px; padding: 0 10px; border: 1px solid var(--blue); border-radius: 9px; background: transparent; color: var(--blue-ink); font: inherit; font-size: 12px; font-weight: 600; cursor: pointer; }
+
+/* ── 学期与按周查看 ───────────────────────────────────── */
+.tt-sembar { padding: 10px 11px; border: 1px solid var(--line); border-radius: 14px; background: var(--card); }
+.tt-sembar-empty { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; color: var(--ink-3); font-size: 12px; line-height: 1.5; }
+.tt-weekbar { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; }
+.tt-weeknav { width: 34px; height: 34px; display: grid; place-items: center; border: 1px solid var(--line); border-radius: 10px; background: var(--paper); color: var(--ink); font-size: 20px; line-height: 1; cursor: pointer; }
+.tt-weeknav:disabled { opacity: .35; cursor: not-allowed; }
+.tt-weeklabel { display: flex; align-items: baseline; gap: 7px; flex: 1; min-width: 120px; }
+.tt-weeklabel b { font-size: 15px; }
+.tt-weeklabel span { color: var(--ink-3); font-size: 11.5px; }
+.tt-weekchips { display: flex; gap: 5px; flex: 0 0 auto; }
+.tt-weekchip { min-height: 30px; padding: 0 9px; border: 1px solid var(--line); border-radius: 9px; background: var(--paper); color: var(--ink-2); font: inherit; font-size: 12px; cursor: pointer; }
+.tt-weekchip.is-on { border-color: var(--blue); background: var(--blue); color: #fff; font-weight: 600; }
+.tt-semline { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-top: 8px; color: var(--ink-3); font-size: 11.5px; line-height: 1.4; }
+.tt-actions .tt-primary { margin-top: 0; }
+.tt-sem-actions { margin-top: 10px; align-items: center; }
+.tt-actions .tt-semclear { margin-left: auto; min-height: 36px; }
+.tt-editrow { flex: 1; min-width: 0; padding: 8px 0; }
+.tt-row-edit .tt-actions { margin-top: 9px; }
+
+/* ── 导入预览：逐行可改 ───────────────────────────────── */
+.tt-preview-head > b { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.tt-preview-head > span { flex: 0 1 auto; text-align: right; }
+.tt-semnote { margin: 8px 0 0; padding: 7px 9px; border-radius: 9px; background: var(--blue-bg); color: var(--blue-ink); font-size: 11.5px; line-height: 1.5; }
+.tt-warnings { margin-top: 8px; padding: 7px 9px; border-radius: 9px; background: var(--amber-bg); color: var(--ink-2); font-size: 11.5px; line-height: 1.45; }
+.tt-warnings p { margin: 2px 0; }
+.tt-preview-list { gap: 8px; }
+.tt-draft { padding: 9px; border: 1px solid var(--line); border-radius: 12px; background: var(--paper); color: var(--ink); }
+.tt-draft-off { opacity: .68; }
+.tt-draft-bad { border-color: var(--rose); }
+.tt-draft-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px; margin-bottom: 7px; }
+.tt-draft-check { display: flex; align-items: center; gap: 6px; min-width: 0; color: var(--ink-2); font-size: 12px; cursor: pointer; }
+.tt-draft-check span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.tt-draft-check input { width: 16px; height: 16px; margin: 0; accent-color: var(--blue); }
+.tt-status { flex: 0 0 auto; padding: 2px 7px; border-radius: 999px; background: var(--blue-bg); color: var(--blue-ink); font-size: 11px; font-weight: 600; line-height: 1.5; white-space: nowrap; }
+.tt-status-off { border: 1px solid var(--line); background: var(--paper); color: var(--ink-3); }
+.tt-status-bad, .tt-status-dup { background: var(--amber-bg); color: var(--ink-2); }
+.tt-status-same { border: 1px solid var(--line); background: var(--paper); color: var(--ink-2); }
+.tt-status-update, .tt-status-write { background: var(--blue-bg); color: var(--blue-ink); }
+.tt-draft-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 7px; }
+.tt-draft-grid label { display: flex; flex-direction: column; gap: 3px; min-width: 0; color: var(--ink-3); font-size: 11px; }
+.tt-draft-grid input, .tt-draft-grid select { width: 100%; min-width: 0; height: 35px; padding: 0 8px; border: 1px solid var(--line); border-radius: 8px; background: var(--card); color: var(--ink); font: inherit; font-size: 12.5px; }
+.tt-draft-grid input:focus, .tt-draft-grid select:focus { outline: 2px solid var(--blue); outline-offset: 1px; }
+.tt-row-msg { margin: 6px 0 0; font-size: 11.5px; line-height: 1.5; }
+.tt-row-err { color: var(--rose); }
+.tt-row-note { color: var(--ink-3); }
+.tt-raw { margin: 5px 0 0; color: var(--ink-3); font-size: 11px; line-height: 1.45; overflow-wrap: anywhere; }
+.tt-mode { display: flex; flex-wrap: wrap; gap: 10px 16px; margin-top: 11px; color: var(--ink-2); font-size: 12.5px; }
+.tt-mode label { display: flex; align-items: center; gap: 6px; cursor: pointer; }
+.tt-mode input { accent-color: var(--blue); }
+
+/* —— 今天页的「今天的课」：只读课表，点哪一行都只是进课表 —— */
+.tt-today { margin: 14px 0 4px; padding: 12px 14px 6px; border: 1px solid var(--line); border-radius: 16px; background: var(--card); box-shadow: 0 1px 2px rgba(23,25,28,.04); }
+.tt-today-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 6px; }
+.tt-today-head .eyebrow { margin: 0; }
+.tt-today-all { min-height: 30px; padding: 0 9px; border: 1px solid var(--line); border-radius: 9px; background: var(--paper); color: var(--blue-ink); font: inherit; font-size: 12px; font-weight: 600; cursor: pointer; }
+.tt-today-all:focus-visible, .tt-today-row:focus-visible { outline: 2px solid var(--blue); outline-offset: 1px; }
+.tt-today-row { display: flex; align-items: center; gap: 10px; width: 100%; padding: 10px 2px; border: 0; border-top: 1px solid var(--line); background: transparent; color: inherit; text-align: left; font: inherit; cursor: pointer; }
+.tt-today-row:first-of-type { border-top: 0; }
+.tt-today-row:hover { background: var(--paper); }
+.tt-today-tags { flex: 0 0 auto; display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 4px; }
+.tt-today-empty { margin: 0; padding: 6px 2px 10px; color: var(--ink-3); font-size: 13px; line-height: 1.55; }
+@media (max-width: 350px) { .tt-draft-grid { grid-template-columns: 1fr 1fr; } .tt-draft-grid label:first-child, .tt-draft-grid label:last-child { grid-column: 1 / -1; } .tt-today-tags { display: none; } }
+
+/* 图片读不全时保留原文、逐行补，以及可选的 AI 辅助整理。 */
+.tt-source { margin: 9px 0; border: 1px solid var(--line); border-radius: 12px; background: var(--paper); }
+.tt-source > summary { padding: 9px 11px; cursor: pointer; font-size: 12.5px; font-weight: 600; color: var(--ink); }
+.tt-source[open] > summary { border-bottom: 1px solid var(--line); }
+.tt-source > .tt-hint { margin: 8px 11px 0; }
+.tt-source-list { list-style: none; margin: 8px 11px 0; padding: 0; max-height: 220px; overflow: auto; border: 1px solid var(--line); border-radius: 10px; background: var(--card); }
+.tt-source-list li { display: flex; align-items: flex-start; gap: 8px; padding: 6px 8px; border-bottom: 1px solid var(--line); font-size: 11.5px; line-height: 1.5; color: var(--ink-2); }
+.tt-source-list li:last-child { border-bottom: 0; }
+.tt-source-list li span { flex: 1; min-width: 0; white-space: pre-wrap; overflow-wrap: anywhere; }
+.tt-source-text { display: block; width: calc(100% - 22px); margin: 8px 11px 11px; border: 1px solid var(--line); border-radius: 10px; padding: 8px 9px; background: var(--card); color: var(--ink-2); font: 11.5px/1.6 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; resize: vertical; }
+.tt-ai { margin: 9px 0; padding: 10px 11px; border: 1px solid var(--line); border-radius: 12px; background: var(--blue-bg); }
+.tt-ai-head { display: flex; align-items: center; justify-content: space-between; gap: 6px 10px; flex-wrap: wrap; font-size: 12.5px; }
+.tt-ai .tt-tag-soft { background: var(--card); color: var(--ink-3); font-weight: 500; }
+.tt-ai > .tt-hint { margin: 5px 0 0; }
+.tt-ai .tt-actions { margin-top: 8px; }
+.tt-ai-error { margin: 7px 0 0; font-size: 11.5px; }
+
+/* —— 周课表：教务处课表式的周视图；课卡按颜色区分，今天的那一列高亮 —— */
+.tt-grid { margin-top: 8px; }
+.tt-grid-head { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; margin: 2px 0 8px; }
+.tt-grid-head > div { display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; min-width: 0; }
+.tt-grid-head b { font-size: 15px; letter-spacing: -.01em; }
+.tt-grid-head span { color: var(--ink-3); font-size: 11px; }
+.tt-grid-count { flex: 0 0 auto; color: var(--ink-2) !important; }
+.tt-grid-wrap { width: 100%; overflow-x: auto; border-radius: 10px; }
+.tt-grid-table { width: 100%; table-layout: fixed; border-collapse: collapse; background: var(--card); font-size: 10.5px; }
+.tt-grid-table th, .tt-grid-table td { border: 1px solid var(--line); }
+.tt-grid-corner, .tt-grid-day { padding: 5px 1px; background: var(--paper); color: var(--ink-2); font-weight: 600; font-size: 10px; text-align: center; white-space: nowrap; }
+.tt-grid-day.is-today { background: var(--blue-bg); color: var(--blue-ink); }
+.tt-grid-time { width: 38px; padding: 4px 1px; background: var(--paper); color: var(--ink-2); text-align: center; font-weight: 500; vertical-align: middle; line-height: 1.25; }
+.tt-grid-time b { display: block; font-size: 9px; line-height: 1.25; word-break: keep-all; }
+.tt-grid-time span { display: block; font-size: 8px; color: var(--ink-3); line-height: 1.3; font-variant-numeric: tabular-nums; }
+.tt-grid-cell { height: 72px; padding: 2px; vertical-align: top; background: var(--card); overflow: hidden; }
+.tt-gcard { display: flex; flex-direction: column; align-items: stretch; gap: 1px; width: 100%; margin: 0 0 2px; padding: 3px; border: 1px solid rgba(var(--tone-rgb), .38); border-radius: 6px; background: rgba(var(--tone-rgb), .13); color: var(--ink); font: inherit; font-size: 10px; line-height: 1.25; text-align: left; cursor: pointer; }
+.tt-gcard:last-child { margin-bottom: 0; }
+.tt-gcard:hover { filter: brightness(.97); }
+.tt-gcard:focus-visible, .tt-extra:focus-visible { outline: 2px solid var(--blue); outline-offset: 1px; }
+.tt-gname { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 4; overflow: hidden; font-size: 10px; font-weight: 650; line-height: 1.22; overflow-wrap: anywhere; word-break: break-word; }
+.tt-gmeta { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: var(--ink-2); font-size: 9px; line-height: 1.3; }
+.tt-gweeks { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: var(--ink-3); font-size: 8px; line-height: 1.3; }
+.tt-tone-0 { --tone-rgb: 59, 130, 246; }
+.tt-tone-1 { --tone-rgb: 245, 158, 11; }
+.tt-tone-2 { --tone-rgb: 16, 185, 129; }
+.tt-tone-3 { --tone-rgb: 139, 92, 246; }
+.tt-tone-4 { --tone-rgb: 239, 68, 68; }
+.tt-tone-5 { --tone-rgb: 6, 182, 212; }
+.tt-grid-hint { margin: 7px 0 0; color: var(--ink-3); font-size: 11px; line-height: 1.5; }
+.tt-grid-extra { margin-top: 9px; padding-top: 8px; border-top: 1px dashed var(--line); }
+.tt-grid-extra > b { font-size: 12px; }
+.tt-grid-extra > .tt-hint { margin: 4px 0 0; }
+.tt-grid-extralist { display: flex; flex-direction: column; gap: 5px; margin-top: 6px; }
+.tt-extra { display: flex; align-items: baseline; gap: 8px; width: 100%; padding: 7px 8px; border: 1px solid rgba(var(--tone-rgb), .35); border-radius: 8px; background: rgba(var(--tone-rgb), .10); color: var(--ink); font: inherit; text-align: left; cursor: pointer; }
+.tt-extra b { font-size: 12px; font-weight: 600; }
+.tt-extra span { margin-left: auto; color: var(--ink-2); font-size: 10.5px; line-height: 1.45; text-align: right; }
+.tt-listtools { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; margin-top: 10px; }
+.tt-listtools > span { color: var(--ink-3); font-size: 11px; }
+.tt-courselist { margin-top: 5px; }
+.tt-courselist.tt-hidden { display: none; }
+@media (max-width: 350px) {
+  .tt-grid-time { width: 34px; }
+  .tt-gcard { padding: 2px; }
+  .tt-gname { font-size: 9.5px; }
+}

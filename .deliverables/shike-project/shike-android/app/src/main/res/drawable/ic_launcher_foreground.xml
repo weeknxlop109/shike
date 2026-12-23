@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  图标语义：一页课件（纸）+ 一条声波（提示音）。
+  这两个形状正好是「双锚」的两端——材料锚与时间锚，也是这个项目的全部意思。
+  108dp 画布只保证中间 72dp 安全区内的可见性，所以图形全部收在 26~82 之间。
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <path
+        android:fillColor="#F7F5EF"
+        android:pathData="M32,24 a6,6 0 0 1 6,-6 h32 a6,6 0 0 1 6,6 v60 a6,6 0 0 1 -6,6 h-32 a6,6 0 0 1 -6,-6 z" />
+
+    <path
+        android:strokeColor="#2F6B57"
+        android:strokeWidth="3.4"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:fillColor="#00000000"
+        android:pathData="M36,54 L43,54 L47,44 L53,64 L59,50 L64,54 L72,54" />
+
+    <path
+        android:strokeColor="#B4623A"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000"
+        android:pathData="M39,32 L69,32" />
+</vector>

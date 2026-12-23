@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="270" viewBox="0 0 480 270">
+<rect width="480" height="270" fill="#FFFDF8"/>
+<rect width="480" height="6" fill="#B4452F"/>
+<text x="28" y="46" font-family="serif" font-size="13" fill="#7C838C">§ 3.1 拉格朗日中值定理</text>
+<text x="28" y="92" font-family="serif" font-size="20" fill="#1A1D21">若 f 在 [a,b] 连续、(a,b) 可导</text>
+<text x="28" y="128" font-family="serif" font-size="20" fill="#1A1D21">则存在 ξ，f′(ξ) = (f(b)−f(a))/(b−a)</text>
+<text x="28" y="164" font-family="serif" font-size="20" fill="#1A1D21">几何意义：某点切线平行于弦</text>
+<line x1="28" y1="210" x2="452" y2="210" stroke="#E3DCCE"/>
+<text x="28" y="238" font-family="sans-serif" font-size="11" fill="#B3AA9A">p.12 · 拾课演示页</text>
+</svg>

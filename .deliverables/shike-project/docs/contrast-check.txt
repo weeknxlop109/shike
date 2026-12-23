@@ -1,0 +1,8 @@
+PASS	纸白 · 正文	#1E2024 on #F7F5EF	14.96:1	need 4.5
+PASS	纸白 · 次要	#5B6069 on #F7F5EF	5.80:1	need 4.5
+PASS	纸白 · 小字	#6F6A62 on #F7F5EF	4.92:1	need 4.5
+PASS	纸白 · 小字在卡上	#6F6A62 on #FFFDF8	5.28:1	need 4.5
+PASS	夜间 · 正文	#EFEDE7 on #15171A	15.34:1	need 4.5
+PASS	夜间 · 次要	#B9B6AE on #15171A	8.86:1	need 4.5
+PASS	夜间 · 小字	#96938C on #15171A	5.86:1	need 4.5
+PASS	纸白 · 主按钮字	#F9F7F1 on #1F2126	15.03:1	need 4.5
